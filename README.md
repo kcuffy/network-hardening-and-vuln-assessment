@@ -44,21 +44,25 @@ Conducted an end-to-end offensive reconnaissance, vulnerability assessment, and 
   sudo iptables --policy INPUT DROP
 
 
-Verified defense efficacy via follow-up Nmap scans, confirming that previously exposed ports transitioned from open to filtered (1,000 scanned ports filtered).
+* Verified defense efficacy via follow-up Nmap scans, confirming that previously exposed ports transitioned from `open` to `filtered` (1,000 scanned ports filtered).
 
-2. Cryptographic Data Protection (GnuPG)
+### 2. Cryptographic Data Protection (`GnuPG`)
 ![GnuPG Key Generation & File Decryption](images/gpg-encryption.png)
+* Generated a 3072-bit RSA key pair (`rsa3072`) with subkeys and revocation certificates for secure file handling.
+* Encrypted sensitive plaintext files using GPG (`AES256`) and validated data integrity through controlled decryption workflows.
 
-Generated a 3072-bit RSA key pair (rsa3072) with subkeys and revocation certificates for secure file handling.Encrypted sensitive plaintext files using GPG (AES256) and validated data integrity through controlled decryption workflows.
-
-3. Multi-Factor Authentication (Google Authenticator / PAM)
+### 3. Multi-Factor Authentication (`Google Authenticator` / PAM)
 ![Ubuntu Google Authenticator MFA Login](images/ubuntu-mfa.png)
+* Hardened Ubuntu Server authentication by integrating **Google Authenticator TOTP** into the system login flow, requiring a dynamic 6-digit verification code alongside standard credentials.
 
-Hardened Ubuntu Server authentication by integrating Google Authenticator TOTP into the system login flow, requiring a dynamic 6-digit verification code alongside standard credentials.
+---
 
-5. Governance & Policy Alignment (BYOD)
+## 🎯 MITRE ATT&CK® & Defensive Mapping
 
-Drafted a corporate Bring Your Own Device (BYOD) security policy governing endpoint patching, vulnerability management, and access controls for personal devices connecting to enterprise resources.
-
-
-🎯 MITRE ATT&CK® & Defensive MappingLab ActivityMITRE ATT&CK Technique / MitigationNmap & Netcat EnumerationT1046 – Network Service DiscoveryWireshark Telnet SniffingT1040 – Network Sniffing / T1552 – Unsecured CredentialsFirewall Policy (iptables)M1030 – Network Segmentation / M1031 – Network Intrusion PreventionUbuntu TOTP IntegrationM1032 – Multi-factor AuthenticationGPG File EncryptionM1041 – Encrypt Sensitive Information
+| Lab Activity | MITRE ATT&CK Technique / Mitigation |
+| :--- | :--- |
+| **Nmap & Netcat Enumeration** | `T1046` – Network Service Discovery |
+| **Wireshark Telnet Sniffing** | `T1040` – Network Sniffing / `T1552` – Unsecured Credentials |
+| **Firewall Policy (`iptables`)** | `M1030` – Network Segmentation / `M1031` – Network Intrusion Prevention |
+| **Ubuntu TOTP Integration** | `M1032` – Multi-factor Authentication |
+| **GPG File Encryption** | `M1041` – Encrypt Sensitive Information |
