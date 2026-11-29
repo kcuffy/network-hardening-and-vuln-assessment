@@ -59,4 +59,6 @@ Hardened Ubuntu Server authentication by integrating Google Authenticator TOTP i
 5. Governance & Policy Alignment (BYOD)
 
 Drafted a corporate Bring Your Own Device (BYOD) security policy governing endpoint patching, vulnerability management, and access controls for personal devices connecting to enterprise resources.
+
+
 🎯 MITRE ATT&CK® & Defensive MappingLab ActivityMITRE ATT&CK Technique / MitigationNmap & Netcat EnumerationT1046 – Network Service DiscoveryWireshark Telnet SniffingT1040 – Network Sniffing / T1552 – Unsecured CredentialsFirewall Policy (iptables)M1030 – Network Segmentation / M1031 – Network Intrusion PreventionUbuntu TOTP IntegrationM1032 – Multi-factor AuthenticationGPG File EncryptionM1041 – Encrypt Sensitive Information
